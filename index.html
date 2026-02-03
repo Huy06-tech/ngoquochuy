@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile | Ngô Quốc Huy</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="card">
+        <!-- Ảnh -->
+        <img src="asset/ngoquochuy.jpg" class="avatar" alt="Ảnh cá nhân">
+
+        <!-- Thông tin chính -->
+        <h1>Ngô Quốc Huy</h1>
+        <p class="subtitle">Sinh viên lớp DA24TTA</p>
+
+        <div class="info">
+            <p><b> Ngày sinh:</b> 28/07/2006</p>
+            <p><b> Lớp:</b> DA24TTA</p>
+        </div>
+
+        <div id="contact" class="box hidden">
+            <p> Email: ngoquochuy06062006@gmail.com</p>
+            <p> SĐT: 0866 884 711</p>
+        </div>
+
+        <div id="hobby" class="box hidden">
+            <p> Đá bóng</p>
+            <p> Ngủ</p>
+            <p> Nghe nhạc</p>
+        </div>
+    </div>
+
+    <script>
+        function showContact() {
+            document.getElementById("contact").classList.toggle("hidden");
+            document.getElementById("hobby").classList.add("hidden");
+        }
+
+        function showHobby() {
+            document.getElementById("hobby").classList.toggle("hidden");
+            document.getElementById("contact").classList.add("hidden");
+        }
+    </script>
+
+</body>
+</html>
+        <!-- Nút bấm -->
+        <div class="buttons">
+            <button onclick="showContact()"> Liên lạc</button>
+            <button onclick="showHobby()"> Sở thích</button>
+        </div>
+  <!-- Nội dung ẩn -->
+        <div id="contact" class="box hidden">
+            <p> Email: ngoquochuy06062006@gmail.com</p>
+            <p> SĐT: 0866 884 711</p>
+        </div>
+
+        <div id="hobby" class="box hidden">
+            <p> Đá bóng</p>
+            <p> Lập trình</p>
+            <p> Nghe nhạc</p>
+        </div>
+
+    <script>
+        function showContact() {
+            document.getElementById("contact").classList.toggle("hidden");
+            document.getElementById("hobby").classList.add("hidden");
+        }
+
+        function showHobby() {
+            document.getElementById("hobby").classList.toggle("hidden");
+            document.getElementById("contact").classList.add("hidden");
+        }
+    </script>
+
+</body>
+</html>
